@@ -19,7 +19,9 @@ Windows
 ## Cloudflare 中转
 担心 IP 被墙？或者不想 IP 被墙？是的！使用 Cloudflare 来中转 V2Ray 的 WebSocket 流量就行！
 
-[使用Cloudflare中转V2Ray流量](https://github.com/233boy/v2ray/wiki/%E4%BD%BF%E7%94%A8Cloudflare%E4%B8%AD%E8%BD%ACV2Ray%E6%B5%81%E9%87%8F)Welcome to the v2ray wiki!
+[使用Cloudflare中转V2Ray流量]
+
+(https://github.com/233boy/v2ray/wiki/%E4%BD%BF%E7%94%A8Cloudflare%E4%B8%AD%E8%BD%ACV2Ray%E6%B5%81%E9%87%8F)Welcome to the v2ray wiki!
 
 [返回主页](https://github.com/lym377/v2ray/wiki)
 
